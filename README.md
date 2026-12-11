@@ -1,6 +1,6 @@
 # Ethical Load Tester
 
-**An asynchronous HTTP load-testing tool in Python (aiohttp) that sends controlled, rate-limited traffic to a server you own and reports response times as CSV, a log and a graph.**
+An asynchronous HTTP load-testing tool in Python (aiohttp) that sends controlled, rate-limited traffic to a server you own and reports response times as CSV, a log and a graph.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![asyncio](https://img.shields.io/badge/asyncio-aiohttp-2C5BB4?style=flat-square)
@@ -78,8 +78,8 @@ ethical-load-tester/
 
 ## Legal and ethical use
 
-Only test servers you own or have **written** permission to test. Unauthorised load testing can break the UK Computer Misuse Act 1990 and similar laws elsewhere.
+Only test servers you own or have written permission to test. Unauthorised load testing can break the UK Computer Misuse Act 1990 and similar laws elsewhere.
 
 ---
 
-**[Rajul Gupta](https://github.com/rajul97)** · MSc Cybersecurity, UWTSD London
+[Rajul Gupta](https://github.com/rajul97) · MSc Cybersecurity, UWTSD London
